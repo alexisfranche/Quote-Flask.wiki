@@ -1,0 +1,1 @@
+https://pypi.org/project/goodreads_quotes/
